@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+        <title>Nathan Miguel</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap"
+        />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+        />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+        />
+        <link rel="stylesheet" href="assets/css/style.css" />
+    </head>
+    <body>
+        <!-- ================================================
+       HERO — o "cartão" no topo
+       Apresentação principal: marca, foto, nome, função,
+       dados rápidos, botão de ação e citação.
+       ================================================ -->
+        <header class="hero">
+            <div class="container">
+                <!-- Linha de cima do cabeçalho: contexto à esquerda
+           e símbolo (mark) à direita, com a inicial do nome. -->
+                <div class="hero-top">
+                    <span class="label">Cartão digital, 2026</span>
+                    <span class="mark">A</span>
+                </div>
+
+                <!-- Foto de perfil. Para trocar, salve sua foto em
+           assets/img/ (ex: foto.jpg) e troque o src abaixo. -->
+                <img
+                    class="avatar"
+                    src="https://placehold.co/300x300/2b2925/ece6db/png?text=Ana"
+                    alt="Foto de perfil de Ana Lima"
+                />
+
+                <!-- Nome principal. O ponto (.dot) ganha cor de destaque. -->
+                <h1>Ana Lima<span class="dot">.</span></h1>
+
+                <!-- Linha de "função" / cargo, em letras pequenas. -->
+                <p class="role">Profissional Multidisciplinar</p>
+
+                <!-- Metadados rápidos: 3 informações que dão contexto
+           antes do visitante rolar a página. -->
+                <div class="hero-meta">
+                    <div>
+                        <span class="label">Baseado em</span>
+                        <strong>São Paulo, BR</strong>
+                    </div>
+                    <div>
+                        <span class="label">Foco</span>
+                        <strong>Projetos, consultoria, acompanhamento</strong>
+                    </div>
+                    <div>
+                        <span class="label">Idiomas</span>
+                        <strong>PT, EN</strong>
+                    </div>
+                </div>
+
+                <!-- Botão de ação (CTA) — leva direto pra seção de contato. -->
+                <a class="cta" href="#contato">Entre em contato →</a>
+
+                <!-- Citação curta de assinatura no fim do hero. -->
+                <p class="thought">
+                    "É fazendo que se aprende a fazer aquilo que se deve
+                    aprender a fazer." <span>Aristóteles</span>
+                </p>
+            </div>
+        </header>
+
+        <!-- ================================================
+       01 SOBRE
+       ================================================ -->
+        <section class="block" id="sobre">
+            <div class="container">
+                <div class="block-head">
+                    <h2>Trabalho que conecta ideias, pessoas e resultado.</h2>
+                    <span class="num">01 / 04</span>
+                </div>
+
+                <p class="lead">
+                    Atendo profissionais e pequenos negócios que precisam de
+                    clareza pra começar e ritmo pra manter projetos vivos. Cada
+                    projeto começa por entender quem você é, o que quer fazer e
+                    quanto tempo tem.
+                </p>
+
+                <p class="lead">
+                    Desde quem está lançando o primeiro serviço até quem precisa
+                    de apoio constante, atendo com escopo claro, prazos honestos
+                    e processo transparente.
+                </p>
+            </div>
+        </section>
+
+        <!-- ================================================
+       02 SERVIÇOS
+       Lista numerada de serviços oferecidos.
+       Para adicionar/remover um serviço, copie ou apague
+       um bloco <li> inteiro.
+       ================================================ -->
+        <section class="block" id="servicos">
+            <div class="container">
+                <div class="block-head">
+                    <h2>O que eu ofereço.</h2>
+                    <span class="num">02 / 04</span>
+                </div>
+
+                <ul class="services">
+                    <li>
+                        <span class="svc-num">→ 01</span>
+                        <div>
+                            <h3>Atendimento personalizado</h3>
+                            <p>
+                                Cada cliente recebe uma proposta feita do zero,
+                                conversando antes de qualquer coisa.
+                            </p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="svc-num">→ 02</span>
+                        <div>
+                            <h3>Consultoria de projetos</h3>
+                            <p>
+                                Te ajudo a estruturar o que você quer fazer, do
+                                plano ao primeiro passo concreto.
+                            </p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="svc-num">→ 03</span>
+                        <div>
+                            <h3>Execução completa</h3>
+                            <p>
+                                Faço o trabalho de ponta a ponta, com você
+                                acompanhando cada etapa do processo.
+                            </p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="svc-num">→ 04</span>
+                        <div>
+                            <h3>Acompanhamento contínuo</h3>
+                            <p>
+                                Apoio mensal pra quem precisa de alguém
+                                constante, não só de um trabalho pontual.
+                            </p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="svc-num">→ 05</span>
+                        <div>
+                            <h3>Mentoria 1:1</h3>
+                            <p>
+                                Sessões individuais pra você desenvolver suas
+                                próprias habilidades e ganhar autonomia.
+                            </p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="svc-num">→ 06</span>
+                        <div>
+                            <h3>Plantão de dúvidas</h3>
+                            <p>
+                                Suporte rápido quando você precisa de uma
+                                segunda opinião na hora certa.
+                            </p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ================================================
+       03 TRABALHOS — galeria de projetos
+       Cada <div class="work"> é UM projeto.
+       Galeria usa CSS Grid de 3 colunas (vira 1 no celular).
+       ================================================ -->
+        <section class="block" id="trabalhos">
+            <div class="container">
+                <div class="block-head">
+                    <h2>Alguns trabalhos.</h2>
+                    <span class="num">03 / 04</span>
+                </div>
+
+                <div class="works">
+                    <a class="work" href="trabalho-1.html">
+                        <img
+                            src="https://placehold.co/1200x800/e3dcce/6e6859/png?text=01"
+                            alt="Capa do Trabalho 01"
+                        />
+                        <h3>Trabalho · 01</h3>
+                        <p class="work-desc">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing
+                            elit. Sed do eiusmod tempor incididunt ut labore.
+                        </p>
+                        <div class="work-meta">
+                            <span>Ver detalhes →</span>
+                        </div>
+                    </a>
+
+                    <a class="work" href="trabalho-2.html">
+                        <img
+                            src="https://placehold.co/1200x800/e3dcce/6e6859/png?text=02"
+                            alt="Capa do Trabalho 02"
+                        />
+                        <h3>Trabalho · 02</h3>
+                        <p class="work-desc">
+                            Ut enim ad minim veniam, quis nostrud exercitation
+                            ullamco laboris nisi ut aliquip ex ea commodo.
+                        </p>
+                        <div class="work-meta">
+                            <span>Ver detalhes →</span>
+                        </div>
+                    </a>
+
+                    <a class="work" href="trabalho-3.html">
+                        <img
+                            src="https://placehold.co/1200x800/e3dcce/6e6859/png?text=03"
+                            alt="Capa do Trabalho 03"
+                        />
+                        <h3>Trabalho · 03</h3>
+                        <p class="work-desc">
+                            Duis aute irure dolor in reprehenderit in voluptate
+                            velit esse cillum dolore eu fugiat nulla.
+                        </p>
+                        <div class="work-meta">
+                            <span>Ver detalhes →</span>
+                        </div>
+                    </a>
+
+                    <a class="work" href="trabalho-4.html">
+                        <img
+                            src="https://placehold.co/1200x800/e3dcce/6e6859/png?text=04"
+                            alt="Capa do Trabalho 04"
+                        />
+                        <h3>Trabalho · 04</h3>
+                        <p class="work-desc">
+                            Excepteur sint occaecat cupidatat non proident, sunt
+                            in culpa qui officia deserunt mollit anim.
+                        </p>
+                        <div class="work-meta">
+                            <span>Ver detalhes →</span>
+                        </div>
+                    </a>
+
+                    <a class="work" href="trabalho-5.html">
+                        <img
+                            src="https://placehold.co/1200x800/e3dcce/6e6859/png?text=05"
+                            alt="Capa do Trabalho 05"
+                        />
+                        <h3>Trabalho · 05</h3>
+                        <p class="work-desc">
+                            Sed ut perspiciatis unde omnis iste natus error sit
+                            voluptatem accusantium doloremque laudantium.
+                        </p>
+                        <div class="work-meta">
+                            <span>Ver detalhes →</span>
+                        </div>
+                    </a>
+
+                    <a class="work" href="trabalho-6.html">
+                        <img
+                            src="https://placehold.co/1200x800/e3dcce/6e6859/png?text=06"
+                            alt="Capa do Trabalho 06"
+                        />
+                        <h3>Trabalho · 06</h3>
+                        <p class="work-desc">
+                            Nemo enim ipsam voluptatem quia voluptas sit
+                            aspernatur aut odit aut fugit, sed quia
+                            consequuntur.
+                        </p>
+                        <div class="work-meta">
+                            <span>Ver detalhes →</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================
+       04 CONTATO
+       ================================================ -->
+        <section class="block" id="contato">
+            <div class="container">
+                <div class="block-head">
+                    <h2>Contato.</h2>
+                    <span class="num">04 / 04</span>
+                </div>
+
+                <!-- Grade 2x2 com os dados de contato. -->
+                <div class="contact-grid">
+                    <div class="contact-cell">
+                        <span class="label">Telefone</span>
+                        <strong>+55 11 99999-9999</strong>
+                    </div>
+                    <div class="contact-cell">
+                        <span class="label">E-mail</span>
+                        <strong
+                            ><a href="mailto:contato@analima.com.br"
+                                >contato@analima.com.br</a
+                            ></strong
+                        >
+                    </div>
+                    <div class="contact-cell">
+                        <span class="label">Endereço</span>
+                        <strong>São Paulo, SP, Brasil</strong>
+                    </div>
+                    <div class="contact-cell">
+                        <span class="label">Atendimento</span>
+                        <strong>Seg a Sex, 09h às 18h</strong>
+                    </div>
+                </div>
+
+                <!-- Linha de redes sociais. Troque o "#" pelo link completo
+           do seu perfil em cada rede (ex: https://instagram.com/seuusuario). -->
+                <div class="socials">
+                    <a href="#">Instagram</a>
+                    <a href="#">LinkedIn</a>
+                    <a href="#">WhatsApp</a>
+                    <a href="#">GitHub</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================
+       FOOTER
+       ================================================ -->
+        <footer>
+            <div class="container">© 2026, Nathan Miguel</div>
+        </footer>
+    </body>
+</html>
